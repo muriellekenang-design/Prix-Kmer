@@ -6,19 +6,19 @@ def add_bg_from_url():
     st.markdown(
         f"""
         <style>
-        .stApp {{
-            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),  url("https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=2000");
-            background-attachment: fixed;
-            background-size: cover;
-        }}
-        
-        .stMarkdown, .stTitle, .stHeader, .stMetric {{
-            background-color: rgba(0, 0, 0, 0.7);
-            color: white;
-            padding: 20px;
-            border-radius: 15px;
-        }}
-        </style>
+            .stApp {{
+                background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),  url("https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=2000");
+                background-attachment: fixed;
+                background-size: cover;
+            }}
+            
+            .stMarkdown, .stTitle, .stHeader, .stMetric {{
+                background-color: rgba(0, 0, 0, 0.7);
+                color: white;
+                padding: 20px;
+                border-radius: 15px;
+            }}
+            </style>
         """,
         unsafe_allow_html=True
     )
